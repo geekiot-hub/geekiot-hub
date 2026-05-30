@@ -1,0 +1,57 @@
+<div align="center">
+
+# Hello, world! [status: building]
+
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Nix-5277C3?logo=nixos&logoColor=white" alt="Nix">
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes"><br>
+  <img src="https://img.shields.io/badge/NATS-27AAE1?logo=nats&logoColor=white" alt="NATS">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/NixOS-5277C3?logo=nixos&logoColor=white" alt="NixOS">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white" alt="LangGraph">
+</div>
+
+## About Me
+
+[Read in Russian](./README_ru.md)
+
+My main languages are Python and Rust. I build microservices, event-driven and ML pipelines. Fan of self-hosted services, experimenting with LLM agents (Harness Systems), and reproducible NixOS infrastructure. Getting into Machine Learning.
+
+## Stack
+
+**Languages:** Python, Rust, Nix, SQL, Bash  
+**ML & AI:** LangGraph, Whisper, MediaPipe, spaCy, scikit-learn, NumPy, HuggingFace Transformers  
+**Backend & Infra:** FastAPI, Celery, NATS, PostgreSQL, Redis, SeaweedFS, Aiogram, Django  
+**DevOps & Tools:** Docker, Kubernetes (Kustomize), GitHub Actions, Prometheus, Grafana, Linux (Ubuntu, NixOS)
+
+## Pinned Projects
+
+**[charisma-master](https://git.geekiot.tech/geekiot/charisma-master)** - AI speech analysis platform: transcription and evaluation of presentations. 6 microservices on K8s. *FastAPI, Rust, K8s, NATS, Whisper, LangGraph*
+
+**[magic-market](https://github.com/desmitry/magic-market)** - Production-grade marketplace with hardened K8s configuration. *FastAPI, Rust, K8s, Docker, NATS*
+
+**[homelab-bot](https://git.geekiot.tech/geekiot/homelab-bot)** - Matrix bot for infrastructure management: Forgejo webhook integration, activity digests, RSS → LLM TL;DR. *Rust, Matrix SDK, PostgreSQL, Docker*
+
+**[nix](https://git.geekiot.tech/geekiot/nix)** - Declarative NixOS config for 2 hosts (homelab + PC) with Flakes, age-encryption, and full self-hosted stack (Nextcloud, Forgejo, Matrix, Prometheus). *NixOS, Flakes, home-manager, sops-nix*
+
+## Currently
+
+Diving into ML fundamentals - NLP, model math and implementations from scratch, model training competitions. Experimenting with LLM agents: tool-calling, multi-agent orchestration, structured outputs.
+
+## Collaboration
+
+My Forgejo instance is private (homelab infrastructure), but I'm open to PRs, issues, and collaborating on open-source - especially Rust, Python infrastructure, or ML tooling. Best way to reach me is email (other contacts listed below).
+
+## Connect
+
+[![Telegram](https://img.shields.io/badge/@mandarin_fan-2CA5E0?logo=telegram&logoColor=white)](https://t.me/mandarin_fan)
+[![Email](https://img.shields.io/badge/geekiot@proton.me-8B89CC?logo=protonmail&logoColor=white)](mailto:geekiot@proton.me)
+[![Git](https://img.shields.io/badge/git.geekiot.tech-000000?logo=git&logoColor=white)](https://git.geekiot.tech/me)
