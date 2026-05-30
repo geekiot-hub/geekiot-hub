@@ -1,8 +1,6 @@
-<div align="center" style="display: flex; align-items: center; justify-content: center; gap: 12px;">
+<div align="center">
 
-<img src="./media/Alien Monster.png" width="36" height="36" alt="alien">
-
-# Hello, world! [status: building]
+# <img src="./media/Alien Monster.png" width="36" height="36" alt="alien"> Hello, world! [status: building]
 
 </div>
 
