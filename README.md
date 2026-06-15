@@ -7,16 +7,16 @@
 <br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Nix-5277C3?logo=nixos&logoColor=white" alt="Nix">
-  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes"><br>
-  <img src="https://img.shields.io/badge/NATS-27AAE1?logo=nats&logoColor=white" alt="NATS">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/NixOS-5277C3?logo=nixos&logoColor=white" alt="NixOS">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white" alt="LangGraph">
+  <img src="https://shields.geekiot.tech/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://shields.geekiot.tech/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
+  <img src="https://shields.geekiot.tech/badge/Nix-5277C3?logo=nixos&logoColor=white" alt="Nix">
+  <img src="https://shields.geekiot.tech/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://shields.geekiot.tech/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes"><br>
+  <img src="https://shields.geekiot.tech/badge/NATS-27AAE1?logo=nats&logoColor=white" alt="NATS">
+  <img src="https://shields.geekiot.tech/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://shields.geekiot.tech/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://shields.geekiot.tech/badge/NixOS-5277C3?logo=nixos&logoColor=white" alt="NixOS">
+  <img src="https://shields.geekiot.tech/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white" alt="LangGraph">
 </div>
 
 ## About Me
@@ -52,6 +52,6 @@ My Forgejo instance is private (homelab infrastructure), but I'm open to PRs, is
 
 ## Connect
 
-[![Telegram](https://img.shields.io/badge/@mandarin_fan-2CA5E0?logo=telegram&logoColor=white)](https://t.me/mandarin_fan)
-[![Email](https://img.shields.io/badge/geekiot@proton.me-8B89CC?logo=protonmail&logoColor=white)](mailto:geekiot@proton.me)
-[![Git](https://img.shields.io/badge/git.geekiot.tech-000000?logo=git&logoColor=white)](https://git.geekiot.tech/me)
+[![Telegram](https://shields.geekiot.tech/badge/@mandarin_fan-2CA5E0?logo=telegram&logoColor=white)](https://t.me/mandarin_fan)
+[![Email](https://shields.geekiot.tech/badge/geekiot@proton.me-8B89CC?logo=protonmail&logoColor=white)](mailto:geekiot@proton.me)
+[![Git](https://shields.geekiot.tech/badge/git.geekiot.tech-000000?logo=git&logoColor=white)](https://git.geekiot.tech/me)
