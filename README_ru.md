@@ -23,7 +23,7 @@
 
 Мои основные языки - Python и Rust. Строю микросервисы, Event-Driven и ML пайплайны. Фанат Self-Hosted сервисов, экспериментов с LLM-агентами (Harness Systems), а также воспроизводимой инфраструктуры NixOS. Вкатываюсь в Machine Learning.
 
-[Read in English](./README.md) &nbsp;|&nbsp; [Резюме](https://git.geekiot.tech/geekiot/resume)
+[Read in English](./README.md) &nbsp;|&nbsp; [Резюме](https://git.geekiot.tech/geekiot/resume) &nbsp;|&nbsp; [Полезные ссылки](https://geekiot.tech)
 
 ## Стек
 
