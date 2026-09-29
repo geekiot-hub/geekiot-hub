@@ -21,7 +21,7 @@
 
 ## About Me
 
-[Read in Russian](./README_ru.md) &nbsp;|&nbsp; [Resume](https://git.geekiot.tech/geekiot/resume) &nbsp;|&nbsp; [My Links](https://geekiot.tech)
+[Read in Russian](./README_ru.md) &nbsp;|&nbsp; [Resume](https://git.geekiot.tech/geekiot/resume/releases/download/latest/resume.pdf) &nbsp;|&nbsp; [My Links](https://geekiot.tech)
 
 My main languages are Python and Rust. I build microservices, event-driven and ML pipelines. Fan of self-hosted services, experimenting with LLM agents (Harness Systems), and reproducible NixOS infrastructure. Getting into Machine Learning.
 
