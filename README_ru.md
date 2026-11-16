@@ -38,9 +38,9 @@
 
 **[magic-market](https://github.com/desmitry/magic-market)** - Production-grade маркетплейс с hardened K8s-конфигурацией. *FastAPI, Rust, K8s, Docker, NATS*
 
-**[homelab-bot](https://git.geekiot.tech/geekiot/homelab-bot)** - Matrix-бот для управления инфраструктурой: интеграция Forgejo-хуков, дайджесты активности, RSS → LLM TL;DR. *Rust, Matrix SDK, PostgreSQL, Docker*
+**[Hermes Homelab · homelab-bot](https://git.geekiot.tech/geekiot/homelab-bot)** - Персональный голосовой агент на базе Hermes в изолированной microVM: HTTPS-шлюз с устойчивой очередью заданий, распознавание речи через Lectio и интеграции через MCP. Голосовой ввод с часов через Android-клиент WatchBridge проходит поэтапную проверку. *NixOS, microVM, Hermes, Lectio, MCP, SQLite, mTLS*
 
-**[nix](https://git.geekiot.tech/geekiot/nix)** - Декларативная конфигурация NixOS для 2 хостов (homelab + ПК) с Flakes, age-шифрованием и полным self-hosted стеком (Nextcloud, Forgejo, Matrix, Prometheus). *NixOS, Flakes, home-manager, sops-nix*
+**[nix-dots](https://git.geekiot.tech/geekiot/nix-dots)** - Декларативная конфигурация рабочих машин и homelab на NixOS и Home Manager. Дендритная архитектура: отдельные аспекты объединяются в профили для разных хостов. Пользовательское окружение, инструменты разработки и self-hosted сервисы (Nextcloud, Forgejo, Matrix, мониторинг). *NixOS, Home Manager, Flakes, flake-parts, import-tree, sops-nix*
 
 ## Сейчас
 

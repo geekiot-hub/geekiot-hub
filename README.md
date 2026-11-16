@@ -38,9 +38,9 @@ My main languages are Python and Rust. I build microservices, event-driven and M
 
 **[magic-market](https://github.com/desmitry/magic-market)** - Production-grade marketplace with hardened K8s configuration. *FastAPI, Rust, K8s, Docker, NATS*
 
-**[homelab-bot](https://git.geekiot.tech/geekiot/homelab-bot)** - Matrix bot for infrastructure management: Forgejo webhook integration, activity digests, RSS → LLM TL;DR. *Rust, Matrix SDK, PostgreSQL, Docker*
+**[Hermes Homelab · homelab-bot](https://git.geekiot.tech/geekiot/homelab-bot)** - Personal voice agent powered by Hermes in an isolated microVM: an HTTPS gateway with a durable task queue, speech recognition via Lectio, and integrations through MCP. Voice input from a smartwatch via the WatchBridge Android client is undergoing phased testing. *NixOS, microVM, Hermes, Lectio, MCP, SQLite, mTLS*
 
-**[nix](https://git.geekiot.tech/geekiot/nix)** - Declarative NixOS config for 2 hosts (homelab + PC) with Flakes, age-encryption, and full self-hosted stack (Nextcloud, Forgejo, Matrix, Prometheus). *NixOS, Flakes, home-manager, sops-nix*
+**[nix-dots](https://git.geekiot.tech/geekiot/nix-dots)** - Declarative configuration for workstations and homelab on NixOS and Home Manager. Dendritic architecture: individual aspects compose into profiles for different hosts. User environment, development tools, and self-hosted services (Nextcloud, Forgejo, Matrix, monitoring). *NixOS, Home Manager, Flakes, flake-parts, import-tree, sops-nix*
 
 ## Currently
 
